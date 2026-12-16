@@ -7,9 +7,17 @@ app = Flask(__name__)
 def atualizar_data():
     return { 'anoAtual': datetime.now().year}
 
-@app.route('/')
-def home():
-    return render_template('home.html')
+@app.route('/contato')
+def contato():
+    return render_template('contato.html')
+
+@app.route('/equipe')
+def equipe():
+    return render_template('equipe.html')
+
+@app.route('/portfolio')
+def portfolio():
+    return render_template('portfolio.html')
 
 if __name__ == '__main__':
-    app.run(debug=True)                                                                                     
+    app.run(debug=True)
