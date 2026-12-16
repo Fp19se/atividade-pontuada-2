@@ -56,6 +56,6 @@ body {
   max-width: 100%;     /* Garante que não ultrapasse a tela no celular */
   height: auto;        /* Mantém a proporção original sem distorcer */
   display: block;      /* Evita espaços indesejados abaixo da imagem */
-  border-radius: 50px; /* Arredonda suavemente os cantos */
+  border-radius: 30px; /* Arredonda suavemente os cantos */
   object-fit: contain; /* Garante que toda a ilustração apareça sem cortes */
 }
